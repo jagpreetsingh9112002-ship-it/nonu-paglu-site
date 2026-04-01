@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Nonu Paglu 🐼❤️</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #cfd9df, #e2ebf0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    max-width: 450px;
+}
+.panda {
+    font-size: 60px;
+}
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background: black;
+    color: white;
+    border: none;
+}
+.hidden {
+    display: none;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="panda">🐼</div>
+    <h1>Hi Nonu Paglu ❤️</h1>
+    <p>I know you're upset... 😔</p>
+    
+    <button onclick="showMessage()">Click Me 🐼</button>
+    
+    <div id="msg" class="hidden">
+        <p>Yrr Gol tera Jaggi thoda gnda boi H but he loves you a lot ❤️</p>
+        <p>You are his dil ke dil ke bhi andr ka Dil 💖</p>
+        <p>You both cannot get angry with each other!!!!!! 🥺</p>
+        <p>– Your Jaggi 🐼💙</p>
+    </div>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("msg").style.display = "block";
+}
+</script>
+
+</body>
+</html>
